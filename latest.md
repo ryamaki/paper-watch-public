@@ -1,111 +1,78 @@
-# Paper candidates for 2026-12-01
+# Paper candidates for 2026-12-03
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 13
-- records available privately: 13
+- records listed: 9
+- records available privately: 9
 
 ## Candidates
 
-### 1. Temporal dynamics of spatial navigation and visuospatial attention: A review of EEG oscillations and event-related potentials.
+### 1. Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans
 
-- first/last authors: Osman Kahveci ... Tamer Demiralp
-- venue/date: International journal of psychophysiology : official journal of the International Organization of Psychophysiology / 2026-11-28
-- doi: 10.1016/j.ijpsycho.2026.113520
-- pmid: 43109972
-- url: https://pubmed.ncbi.nlm.nih.gov/43109972
+- first/last authors: Muhammad Badarnee ... Mohammed R Milad
+- venue/date: eLife / 2026-12-02
+- doi: 10.7554/elife.108043
+- url: https://elifesciences.org/articles/108043
 
-### 2. Domain-general and domain-specific neural mechanisms underlie metacognition in social and perceptual decisions
+### 2. Goals, routes, and strategies: neural mechanisms of value coding in goal-directed navigation across species.
 
-- first/last authors: Mattes, R. S. ... Soutschek, A.
-- venue/date: bioRxiv / 2026-11-28
-- doi: 10.64898/2026.11.27.769730
-- url: https://doi.org/10.64898/2026.11.27.769730
+- first/last authors: Thackery I Brown ... Shantanu P Jadhav
+- venue/date: Neuroscience and biobehavioral reviews / 2026-12-01
+- doi: 10.1016/j.neubiorev.2026.107131
+- pmid: 43119317
+- url: https://pubmed.ncbi.nlm.nih.gov/43119317
 
-### 3. Individual differences in achievement goal orientation predict neural responses to negative feedback.
+### 3. Descriptor-aware meta-ensemble learning reveals cross-target pharmacophore recognition patterns across CNS-related therapeutic targets.
 
-- first/last authors: Darian A Raizberg ... Elizabeth Tricomi
-- venue/date: Trends in neuroscience and education / 2026-10-24
-- doi: 10.1016/j.tine.2026.100303
-- pmid: 43057790
-- url: https://pubmed.ncbi.nlm.nih.gov/43057790
+- first/last authors: Tangilal Dihan Chowdhury ... Kaiissar Mannoor
+- venue/date: Journal of computer-aided molecular design / 2026-12-02
+- doi: 10.1007/s10822-026-00976-2
+- pmid: 43120209
+- url: https://pubmed.ncbi.nlm.nih.gov/43120209
 
-### 4. A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function
+### 4. Child-specific harm aversion during intergroup retaliation: Behavioral and fMRI investigation.
 
-- first/last authors: Anna Vasilevskaya ... Georg B Keller
-- venue/date: eLife / 2026-12-01
-- doi: 10.7554/elife.110827
-- url: https://elifesciences.org/articles/110827
+- first/last authors: Xiaochun Han ... Shihui Han
+- venue/date: Social cognitive and affective neuroscience / 2026-12-01
+- doi: 10.1093/scan/nsag095
+- pmid: 43116581
+- url: https://pubmed.ncbi.nlm.nih.gov/43116581
 
-### 5. Mapping intermediate cognitive representations within a frontal cortical hierarchy for mnemonic olfactory decisions in mice.
+### 5. Beyond Cross-Sectional BARTharm: A Comprehensive Bayesian Framework for Longitudinal Harmonisation, Posterior Prediction, and Uncertainty Quantification
 
-- first/last authors: Josefine Reuschenbach ... Izumi Fukunaga
-- venue/date: PNAS nexus / 2026-11-16
-- doi: 10.1093/pnasnexus/pgag393
-- pmid: 43095316
-- url: https://pubmed.ncbi.nlm.nih.gov/43095316
+- first/last authors: Ghassaei, Y. ... Gangahi, H.
+- venue/date: bioRxiv / 2026-11-30
+- doi: 10.64898/2026.11.27.769670
+- url: https://doi.org/10.64898/2026.11.27.769670
 
-### 6. Impact of prenatal cannabis exposure on infant fMRI odor-task activation.
+### 6. Employing computational simulations of prairie vole nucleus accumbens medium spiny neurons identifies inwardly rectifying potassium channels as a target of perinatal flame retardant exposure.
 
-- first/last authors: Dahyeon Kang ... Natalia M Kleinhans
-- venue/date: Neuroimage. Reports / 2026-11-16
-- doi: 10.1016/j.ynirp.2026.100429
-- pmid: 43105856
-- url: https://pubmed.ncbi.nlm.nih.gov/43105856
+- first/last authors: Ashika Kamjula ... John Meitzen
+- venue/date: Neurotoxicology / 2026-12-01
+- doi: 10.1016/j.neuro.2026.103610
+- pmid: 43119162
+- url: https://pubmed.ncbi.nlm.nih.gov/43119162
 
-### 7. The psychology of negotiation alternatives: Power, pathways, and performance.
+### 7. Pathway specific activation of striatal APJ receptor suppresses dopamine D1 receptor sensitization and L-DOPA induced dyskinesia
 
-- first/last authors: Michael Schaerer ... Roderick I Swaab
-- venue/date: Current opinion in psychology / 2026-07-06
-- doi: 10.1016/j.copsyc.2026.102357
-- pmid: 42462295
-- url: https://pubmed.ncbi.nlm.nih.gov/42462295
+- first/last authors: Ahmed, M. R. ... Rajadas, J.
+- venue/date: bioRxiv / 2026-11-30
+- doi: 10.64898/2026.11.16.766711
+- url: https://doi.org/10.64898/2026.11.16.766711
 
-### 8. Effects of Power Role Transitions on Unethical Behavior and Cooperative Trust: Experimental Evidence From Repeated Behavioral Games.
+### 8. Piezo1-mediated ferroptosis drives dopaminergic neurodegeneration in Parkinson’s disease via the CaMKII/Nrf2/GPX4 signaling pathway
 
-- first/last authors: Yudan Pang ... Fang Lan
-- venue/date: Brain and behavior / 2026-12-01
-- doi: 10.1002/brb3.71969
-- pmid: 43102838
-- url: https://pubmed.ncbi.nlm.nih.gov/43102838
+- first/last authors: Yifei Liu ... Jing Feng
+- venue/date: Communications Biology / 2026-12-02
+- doi: 10.1038/s42003-026-11458-4
+- url: https://www.nature.com/articles/s42003-026-11458-4
 
-### 9. Active Inference and Predictive Processing for Skill Learning: Implications for Skill Acquisition in Coaching Practice.
+### 9. Financial Vulnerability in Persons With Traumatic Brain Injury (TBI): A TBI Model Systems Collaborative Module Research Study.
 
-- first/last authors: Jon Mackey ... Jamie Taylor
-- venue/date: European journal of sport science / 2026-12-01
-- doi: 10.1002/ejsc.70292
-- pmid: 43010665
-- url: https://pubmed.ncbi.nlm.nih.gov/43010665
-
-### 10. A Modeling Analysis of Dual Core Risk Factors for Non-Suicidal Self-Injury in Adolescents: Emotional Abuse and Severe Depression Symptoms.
-
-- first/last authors: Ge-Ying Xiang ... Hui-Rong Guo
-- venue/date: Brain and behavior / 2026-12-01
-- doi: 10.1002/brb3.71962
-- pmid: 43107490
-- url: https://pubmed.ncbi.nlm.nih.gov/43107490
-
-### 11. Specific language process or repurposed sensorimotor mechanism? Hypotheses on the evolution of language syntax.
-
-- first/last authors: Georgios Papageorgiou ... Luciano Fadiga
-- venue/date: Physics of life reviews / 2026-10-27
-- doi: 10.1016/j.plrev.2026.10.002
-- pmid: 42994285
-- url: https://pubmed.ncbi.nlm.nih.gov/42994285
-
-### 12. Plume Events: Rapid and Local Increases in Blood-Brain Barrier Permeability Tuned to Behavior, Predicted by Endothelial Calcium Events and Driven by Histaminergic Axons
-
-- first/last authors: Turner, K. ... Moore, C. I.
-- venue/date: bioRxiv / 2026-11-28
-- doi: 10.64898/2026.11.10.765662
-- url: https://doi.org/10.64898/2026.11.10.765662
-
-### 13. Increasing Health Literacy on ADHD: A Cross-Disciplinary Integrative Review Examining the Impact of ADHD on Brain Maturation, Composition and Function and Cognitive Processes Across the Life Course.
-
-- first/last authors: Louise E Brown ... Bronwyn Myers
-- venue/date: Child psychiatry and human development / 2025-02-26
-- doi: 10.1007/s10578-025-01815-5
-- pmid: 40011386
-- url: https://pubmed.ncbi.nlm.nih.gov/40011386
+- first/last authors: Robin A Hanks ... Jean Lengenfelder
+- venue/date: The Journal of head trauma rehabilitation / 2026-12-01
+- doi: 10.1097/htr.0000000000001233
+- pmid: 43114057
+- url: https://pubmed.ncbi.nlm.nih.gov/43114057
