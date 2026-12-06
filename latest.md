@@ -1,86 +1,119 @@
-# Paper candidates for 2026-12-05
+# Paper candidates for 2026-12-06
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 10
-- records available privately: 10
+- records listed: 14
+- records available privately: 14
 
 ## Candidates
 
-### 1. Conditional variational Bayesian hierarchical optimization network for EEG-based emotion recognition.
+### 1. Neural mechanisms of uncertain decision-making in depressed adolescents: Evidence from time-frequency and functional connectivity analyses.
 
-- first/last authors: Ying Liu ... Dingming Wu
-- venue/date: NeuroImage / 2026-12-03
-- doi: 10.1016/j.neuroimage.2026.122370
-- pmid: 43132200
-- url: https://pubmed.ncbi.nlm.nih.gov/43132200
+- first/last authors: Cheng Zhao ... Yunen Chen
+- venue/date: Brain and cognition / 2026-12-04
+- doi: 10.1016/j.bandc.2026.106500
+- pmid: 43138772
+- url: https://pubmed.ncbi.nlm.nih.gov/43138772
 
-### 2. Investigating the role of acetylcholine in attention and perceptual decision-making using donepezil
+### 2. Associative learning reshapes the balance of striatal cell-type-specific activity during directional sensorimotor transformations
 
-- first/last authors: Foster, L. ... Frangou, P.
-- venue/date: bioRxiv / 2026-12-02
-- doi: 10.64898/2026.11.30.770346
-- url: https://doi.org/10.64898/2026.11.30.770346
+- first/last authors: Rodriguez-Morales, G. ... Howe, M.
+- venue/date: bioRxiv / 2026-12-03
+- doi: 10.64898/2026.12.02.769202
+- url: https://doi.org/10.64898/2026.12.02.769202
 
-### 3. Cerebellar predictive coding and modulation of dopaminergic signaling in opioid addiction.
+### 3. Dopamine-receptor-defined BLA-striatal pathways support spontaneous odor valence.
 
-- first/last authors: Soodeh Rajabi ... Effat Ramshini
-- venue/date: Progress in neuro-psychopharmacology & biological psychiatry / 2026-12-03
-- doi: 10.1016/j.pnpbp.2026.112036
-- pmid: 43132167
-- url: https://pubmed.ncbi.nlm.nih.gov/43132167
+- first/last authors: Sarah E Sniffen ... Daniel W Wesson
+- venue/date: The Journal of neuroscience : the official journal of the Society for Neuroscience / 2026-12-04
+- doi: 10.1523/jneurosci.1255-26.2026
+- pmid: 43139651
+- url: https://pubmed.ncbi.nlm.nih.gov/43139651
 
-### 4. Goal-directed learning is hemispherically segregated in the dorsal striatum
+### 4. Neural signatures of harm aversion predict later willingness to exert effort for others' rewards.
 
-- first/last authors: Hart, G. ... Balleine, B.
-- venue/date: bioRxiv / 2026-12-02
-- doi: 10.64898/2026.11.30.770394
-- url: https://doi.org/10.64898/2026.11.30.770394
+- first/last authors: Luis Sebastian Contreras-Huerta ... Matthew A J Apps
+- venue/date: Cortex; a journal devoted to the study of the nervous system and behavior / 2026-09-21
+- doi: 10.1016/j.cortex.2026.08.018
+- pmid: 42828914
+- url: https://pubmed.ncbi.nlm.nih.gov/42828914
 
-### 5. Theories of the canonical circuits of the cerebral cortex.
+### 5. The Central Nucleus of the Amygdala Encodes the Motivation to Pursue Ethanol.
 
-- authors: Edmund T Rolls
-- venue/date: Cerebral cortex (New York, N.Y. : 1991) / 2026-12-04
-- doi: 10.1093/cercor/bhag194
-- pmid: 43138483
-- url: https://pubmed.ncbi.nlm.nih.gov/43138483
+- first/last authors: Matilde Castro ... Patricia H Janak
+- venue/date: The Journal of neuroscience : the official journal of the Society for Neuroscience / 2026-12-04
+- doi: 10.1523/jneurosci.0834-26.2026
+- pmid: 43139652
+- url: https://pubmed.ncbi.nlm.nih.gov/43139652
 
-### 6. PVH CRH Neurons Contribute to Long-Term Affective Behavioral Alterations Following Severe Burn Injury in Mice.
+### 6. Salient affective scenes compete with concurrent visual responses in the absence of task demands.
 
-- first/last authors: Quantong Xu ... Jinfang Ge
-- venue/date: Brain research bulletin / 2026-12-03
-- doi: 10.1016/j.brainresbull.2026.112252
-- pmid: 43132356
-- url: https://pubmed.ncbi.nlm.nih.gov/43132356
+- first/last authors: Arash Mirifar ... Andreas Keil
+- venue/date: Cortex; a journal devoted to the study of the nervous system and behavior / 2026-09-23
+- doi: 10.1016/j.cortex.2026.09.011
+- pmid: 42843157
+- url: https://pubmed.ncbi.nlm.nih.gov/42843157
 
-### 7. Context reconfigures cerebellar inputs to facilitate flexible learning
+### 7. Impaired cholinergic modulation of striatal spiny projection neurons in repetitive behaviors associated with TSHZ3-linked autism spectrum disorder
 
-- first/last authors: Chen, X. ... Medina, J. F.
-- venue/date: bioRxiv / 2026-12-02
-- doi: 10.64898/2026.11.30.770336
-- url: https://doi.org/10.64898/2026.11.30.770336
+- first/last authors: Graniou, J. ... Gubellini, P.
+- venue/date: bioRxiv / 2026-12-03
+- doi: 10.64898/2026.11.12.766099
+- url: https://doi.org/10.64898/2026.11.12.766099
 
-### 8. Multi-nodal regulation of olfactory dishabituation in Drosophila
+### 8. Mechanisms of impaired awareness of hypoglycaemia: Lessons from neuroimaging.
 
-- first/last authors: Alexandros G Charonitakis ... Efthimios M C Skoulakis
-- venue/date: eLife / 2026-12-04
-- doi: 10.7554/elife.106322
-- pmid: 43138078
-- url: https://elifesciences.org/articles/106322
+- authors: Pratik Choudhary
+- venue/date: Diabetic medicine : a journal of the British Diabetic Association / 2026-11-06
+- doi: 10.1111/dme.70510
+- pmid: 42995407
+- url: https://pubmed.ncbi.nlm.nih.gov/42995407
 
-### 9. Neuroprotection without hypothermia: a clinical framework for the late preterm infant with encephalopathy.
+### 9. Brain-wide projections of VGLUT2- and Drd2-expressing neurons in the rostral part of the mediodorsal thalamic nucleus of the mouse.
 
-- first/last authors: Khorshid Mohammad ... Sonia L Bonifacio
-- venue/date: Pediatric research / 2026-12-03
-- doi: 10.1038/s41390-026-05717-7
-- pmid: 43132873
-- url: https://pubmed.ncbi.nlm.nih.gov/43132873
+- first/last authors: Tian-Yu Zhao ... Fu-Xing Zhang
+- venue/date: IBRO neuroscience reports / 2026-10-30
+- doi: 10.1016/j.ibneur.2026.10.014
+- pmid: 43022716
+- url: https://pubmed.ncbi.nlm.nih.gov/43022716
 
-### 10. Comparing the effects of temporal regularity on brain activity during perceptual and motor timing
+### 10. Pre-sleep acute stress modulates sleep-dependent emotional memory.
 
-- first/last authors: Niida, M. ... Ogawa, K.
-- venue/date: bioRxiv / 2026-12-02
-- doi: 10.64898/2026.11.30.770335
-- url: https://doi.org/10.64898/2026.11.30.770335
+- first/last authors: Emil Hein ... Anu-Katriina Pesonen
+- venue/date: Neurobiology of learning and memory / 2026-09-30
+- doi: 10.1016/j.nlm.2026.108218
+- pmid: 42815793
+- url: https://pubmed.ncbi.nlm.nih.gov/42815793
+
+### 11. Hungry Minds: The Clinical Psychopathology of Motivation.
+
+- authors: Leonardo F Fontenelle
+- venue/date: The Psychiatric clinics of North America / 2026-08-13
+- doi: 10.1016/j.psc.2025.12.001
+- pmid: 42914491
+- url: https://pubmed.ncbi.nlm.nih.gov/42914491
+
+### 12. Multi-head cross-band attention for EEG-based emotion recognition: A graph neural network approach with label smoothing.
+
+- first/last authors: Youxiang Cui ... Haoyang Liu
+- venue/date: PloS one / 2026-12-04
+- doi: 10.1371/journal.pone.0363908
+- pmid: 43138214
+- url: https://pubmed.ncbi.nlm.nih.gov/43138214
+
+### 13. Mindful Noting Practice is Associated with Reduced Posterior Cingulate Cortex Activity Following Worry.
+
+- first/last authors: Lia Antico ... Judson A Brewer
+- venue/date: Social cognitive and affective neuroscience / 2026-12-04
+- doi: 10.1093/scan/nsag096
+- pmid: 43137558
+- url: https://pubmed.ncbi.nlm.nih.gov/43137558
+
+### 14. Cell type-specific optogenetic ground truth for the LFP aperiodic exponent as a marker of cortical inhibition
+
+- first/last authors: Abdollahi Sarvi, M. ... Sardaripour, A.
+- venue/date: bioRxiv / 2026-12-03
+- doi: 10.64898/2026.12.01.770564
+- url: https://doi.org/10.64898/2026.12.01.770564
