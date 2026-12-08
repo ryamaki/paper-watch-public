@@ -1,66 +1,58 @@
-# Paper candidates for 2026-12-07
+# Paper candidates for 2026-12-08
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 7
-- records available privately: 7
+- records listed: 6
+- records available privately: 6
 
 ## Candidates
 
-### 1. Left VLPFC Stimulation by TMS can Promote Incidental Memory for Emotional scenes.
+### 1. Neural mechanisms of willed attention control
 
-- first/last authors: Xiangru Wang ... Heming Gao
-- venue/date: Brain topography / 2026-12-05
-- doi: 10.1007/s10548-026-01275-7
-- pmid: 43142533
-- url: https://pubmed.ncbi.nlm.nih.gov/43142533
+- first/last authors: Changhao Xiong ... Yujun Chen
+- venue/date: eLife / 2026-12-07
+- doi: 10.7554/elife.110199
+- pmid: 43147654
+- url: https://elifesciences.org/articles/110199
 
-### 2. Pediatric traumatic brain injury elicits acute neuroinflammation and long-term changes in social, cognitive, and decision-making behaviors in male and female rats.
+### 2. Protocol for assessing social decision-making in mice using operant conditioning.
 
-- first/last authors: Marissa A Smail ... Kathryn M Lenz
-- venue/date: Experimental neurology / 2026-12-05
-- doi: 10.1016/j.expneurol.2026.116155
-- pmid: 43143135
-- url: https://pubmed.ncbi.nlm.nih.gov/43143135
+- first/last authors: Michela Gusmini ... Diego Scheggia
+- venue/date: STAR protocols / 2026-12-07
+- doi: 10.1016/j.xpro.2026.105011
+- pmid: 43147737
+- url: https://pubmed.ncbi.nlm.nih.gov/43147737
 
-### 3. Explainable AI-empowered single-nanozyme array for quantitative deconvolution of catecholamine mixtures.
+### 3. Cortical Sources of Agreement and Disagreement: An hdEEG Study.
 
-- first/last authors: SuXuan Liao ... Mei Li
-- venue/date: Mikrochimica acta / 2026-12-05
-- doi: 10.1007/s00604-026-08626-y
-- pmid: 43142457
-- url: https://pubmed.ncbi.nlm.nih.gov/43142457
+- first/last authors: Timofei Ponomarev ... Alexander Kaplan
+- venue/date: Brain topography / 2026-12-07
+- doi: 10.1007/s10548-026-01281-9
+- pmid: 43147432
+- url: https://pubmed.ncbi.nlm.nih.gov/43147432
 
-### 4. Dynamic changes of event-related potentials in response to cooperation at a risk of personal loss in a social dilemma game.
+### 4. Bayesian Evaluation of LLM-Derived Clinical Priors for Early rTMS Response Prediction.
 
-- first/last authors: SuiXin Chen ... Li Sui
-- venue/date: Neuroscience letters / 2026-12-05
-- doi: 10.1016/j.neulet.2026.138810
-- pmid: 43143190
-- url: https://pubmed.ncbi.nlm.nih.gov/43143190
+- first/last authors: Wenna Lai ... Qing Li
+- venue/date: IEEE transactions on neural systems and rehabilitation engineering : a publication of the IEEE Engineering in Medicine and Biology Society / 2026-12-07
+- doi: 10.1109/tnsre.2026.3760939
+- pmid: 43147762
+- url: https://pubmed.ncbi.nlm.nih.gov/43147762
 
-### 5. Dissociating intensity and specificity: a multidimensional framework for visual imagery vividness.
+### 5. Simulated spaceflight disrupts immune and intestinal homeostasis and induces neuroinflammation, axonal injury, and behavioral deficits.
 
-- authors: Luis Eudave
-- venue/date: Neuroscience of consciousness / 2026-12-04
-- doi: 10.1093/nc/niag079
-- pmid: 43142034
-- url: https://pubmed.ncbi.nlm.nih.gov/43142034
+- first/last authors: Marissa Burke ... Sonia Villapol
+- venue/date: Brain, behavior, and immunity / 2026-12-06
+- doi: 10.1016/j.bbi.2026.107325
+- pmid: 43144768
+- url: https://pubmed.ncbi.nlm.nih.gov/43144768
 
-### 6. Separation of BOLD and non-BOLD components in multi-echo fMRI: Evaluating new metrics for improved component classification.
+### 6. A Multidimensional Electrophysiological Framework Reveals Nonlinear Population-Level Trajectories of Functional Maturation in hiPSC-Derived Dopaminergic Neurons.
 
-- first/last authors: Švestková Tereza ... Mikl Michal
-- venue/date: NeuroImage / 2026-12-05
-- doi: 10.1016/j.neuroimage.2026.122387
-- pmid: 43143231
-- url: https://pubmed.ncbi.nlm.nih.gov/43143231
-
-### 7. Non-sensory coding in somatosensory cortex.
-
-- first/last authors: Miguel Maravall ... Rasmus S Petersen
-- venue/date: Current opinion in neurobiology / 2026-12-05
-- doi: 10.1016/j.conb.2026.103293
-- pmid: 43142752
-- url: https://pubmed.ncbi.nlm.nih.gov/43142752
+- first/last authors: Yongkang Wu ... Yi Dong
+- venue/date: Advanced science (Weinheim, Baden-Wurttemberg, Germany) / 2026-12-06
+- doi: 10.1002/advs.79087
+- pmid: 43145008
+- url: https://pubmed.ncbi.nlm.nih.gov/43145008
