@@ -1,4 +1,4 @@
-# Paper candidates for 2026-12-08
+# Paper candidates for 2026-12-09
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
@@ -9,50 +9,49 @@ Public metadata index for ChatGPT Task. Abstracts and scoring details are intent
 
 ## Candidates
 
-### 1. Neural mechanisms of willed attention control
+### 1. Working memory guides perceptual decisions through fast capture and slow drift
 
-- first/last authors: Changhao Xiong ... Yujun Chen
-- venue/date: eLife / 2026-12-07
-- doi: 10.7554/elife.110199
-- pmid: 43147654
-- url: https://elifesciences.org/articles/110199
+- first/last authors: Hyung-Bum Park ... Weiwei Zhang
+- venue/date: eLife / 2026-12-08
+- doi: 10.7554/elife.110055
+- pmid: 43152731
+- url: https://elifesciences.org/articles/110055
 
-### 2. Protocol for assessing social decision-making in mice using operant conditioning.
+### 2. Disentangling the Temporal Signatures of Conditioned Pupil Dilation: Distinct Valence- and Prediction-Error-Related Components Revealed by Mega-Analysis.
 
-- first/last authors: Michela Gusmini ... Diego Scheggia
-- venue/date: STAR protocols / 2026-12-07
-- doi: 10.1016/j.xpro.2026.105011
-- pmid: 43147737
-- url: https://pubmed.ncbi.nlm.nih.gov/43147737
+- first/last authors: Johannes B Finke ... Tim Klucken
+- venue/date: Psychophysiology / 2026-12-09
+- doi: 10.1111/psyp.70475
+- pmid: 43150131
+- url: https://pubmed.ncbi.nlm.nih.gov/43150131
 
-### 3. Cortical Sources of Agreement and Disagreement: An hdEEG Study.
+### 3. A new physicalist model of phenomenal consciousness.
 
-- first/last authors: Timofei Ponomarev ... Alexander Kaplan
-- venue/date: Brain topography / 2026-12-07
-- doi: 10.1007/s10548-026-01281-9
-- pmid: 43147432
-- url: https://pubmed.ncbi.nlm.nih.gov/43147432
+- authors: Wieslaw L Galus
+- venue/date: Cognitive processing / 2026-12-08
+- doi: 10.1007/s10339-026-01399-5
+- pmid: 43153067
+- url: https://pubmed.ncbi.nlm.nih.gov/43153067
 
-### 4. Bayesian Evaluation of LLM-Derived Clinical Priors for Early rTMS Response Prediction.
+### 4. Human decision-makers terminate evidence accumulation using flexible decision rules
 
-- first/last authors: Wenna Lai ... Qing Li
-- venue/date: IEEE transactions on neural systems and rehabilitation engineering : a publication of the IEEE Engineering in Medicine and Biology Society / 2026-12-07
-- doi: 10.1109/tnsre.2026.3760939
-- pmid: 43147762
-- url: https://pubmed.ncbi.nlm.nih.gov/43147762
+- first/last authors: Kalburge, I. ... Gold, J. I.
+- venue/date: bioRxiv / 2026-12-07
+- doi: 10.64898/2026.03.18.712662
+- url: https://doi.org/10.64898/2026.03.18.712662
 
-### 5. Simulated spaceflight disrupts immune and intestinal homeostasis and induces neuroinflammation, axonal injury, and behavioral deficits.
+### 5. Cognitive world: bridging human cognition and hybrid digital reality in the neuromorphic era.
 
-- first/last authors: Marissa Burke ... Sonia Villapol
-- venue/date: Brain, behavior, and immunity / 2026-12-06
-- doi: 10.1016/j.bbi.2026.107325
-- pmid: 43144768
-- url: https://pubmed.ncbi.nlm.nih.gov/43144768
+- first/last authors: Saeed Banaeian Far ... Mohammad Reza Chalak Qazani
+- venue/date: Biological cybernetics / 2026-12-07
+- doi: 10.1007/s00422-026-01069-x
+- pmid: 43149736
+- url: https://pubmed.ncbi.nlm.nih.gov/43149736
 
-### 6. A Multidimensional Electrophysiological Framework Reveals Nonlinear Population-Level Trajectories of Functional Maturation in hiPSC-Derived Dopaminergic Neurons.
+### 6. Circular inference in visual cortical hierarchies in schizophrenia.
 
-- first/last authors: Yongkang Wu ... Yi Dong
-- venue/date: Advanced science (Weinheim, Baden-Wurttemberg, Germany) / 2026-12-06
-- doi: 10.1002/advs.79087
-- pmid: 43145008
-- url: https://pubmed.ncbi.nlm.nih.gov/43145008
+- first/last authors: Shuhei Hara ... Hidehiko Takahashi
+- venue/date: Psychiatry and clinical neurosciences / 2026-07-14
+- doi: 10.1111/pcn.70104
+- pmid: 42449492
+- url: https://pubmed.ncbi.nlm.nih.gov/42449492
