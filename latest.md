@@ -1,57 +1,94 @@
-# Paper candidates for 2026-12-09
+# Paper candidates for 2026-12-10
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 6
-- records available privately: 6
+- records listed: 11
+- records available privately: 11
 
 ## Candidates
 
-### 1. Working memory guides perceptual decisions through fast capture and slow drift
+### 1. Rapidly decreasing phasic dopamine responses precede a valence switch during satiation of sodium appetite
 
-- first/last authors: Hyung-Bum Park ... Weiwei Zhang
-- venue/date: eLife / 2026-12-08
-- doi: 10.7554/elife.110055
-- pmid: 43152731
-- url: https://elifesciences.org/articles/110055
+- authors: Paula Bazzino, Dionne C.R. Russchen, Alexandra T. Keinath, Mitchell F. Roitman, James E. McCutcheon
+- venue/date: Current Biology / 2026-12-09
+- doi: 10.1016/j.cub.2026.11.032
+- url: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01603-9
 
-### 2. Disentangling the Temporal Signatures of Conditioned Pupil Dilation: Distinct Valence- and Prediction-Error-Related Components Revealed by Mega-Analysis.
+### 2. Adding Serotonin as a Director in the Actor-Critic Model.
 
-- first/last authors: Johannes B Finke ... Tim Klucken
-- venue/date: Psychophysiology / 2026-12-09
-- doi: 10.1111/psyp.70475
-- pmid: 43150131
-- url: https://pubmed.ncbi.nlm.nih.gov/43150131
+- first/last authors: Mitchell G Spring ... Katherine M Nautiyal
+- venue/date: ACS chemical neuroscience / 2026-12-09
+- doi: 10.1021/acschemneuro.6c00403
+- pmid: 43159303
+- url: https://pubmed.ncbi.nlm.nih.gov/43159303
 
-### 3. A new physicalist model of phenomenal consciousness.
+### 3. Emotional memory: the significance of phenomenology for memory research.
 
-- authors: Wieslaw L Galus
-- venue/date: Cognitive processing / 2026-12-08
-- doi: 10.1007/s10339-026-01399-5
-- pmid: 43153067
-- url: https://pubmed.ncbi.nlm.nih.gov/43153067
+- authors: Laura Bickel
+- venue/date: Neuroscience of consciousness / 2026-12-08
+- doi: 10.1093/nc/niag083
+- pmid: 43157387
+- url: https://pubmed.ncbi.nlm.nih.gov/43157387
 
-### 4. Human decision-makers terminate evidence accumulation using flexible decision rules
+### 4. Beta Frequency Shifts in Decision-Making: Spectral Fingerprints or Communication Channels?
 
-- first/last authors: Kalburge, I. ... Gold, J. I.
+- first/last authors: Saskia Haegens ... Elie Rassi
+- venue/date: The Journal of neuroscience : the official journal of the Society for Neuroscience / 2026-12-09
+- doi: 10.1523/jneurosci.0126-26.2026
+- pmid: 43161084
+- url: https://pubmed.ncbi.nlm.nih.gov/43161084
+
+### 5. The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings
+
+- first/last authors: Shenqin Yao ... Hongkui Zeng
+- venue/date: Nature Neuroscience / 2026-12-09
+- doi: 10.1038/s41593-026-02525-4
+- url: https://www.nature.com/articles/s41593-026-02525-4
+
+### 6. Prefrontal cortex immaturity and reward circuit hijacking: Why anti-obesity policies fail to protect children from ultra-processed food overconsumption.
+
+- first/last authors: Manuel Alejandro Vargas-Vargas ... Christian Cortés-Rojo
+- venue/date: World journal of clinical pediatrics / 2026-12-09
+- doi: 10.5409/wjcp.120921
+- pmid: 42964675
+- url: https://pubmed.ncbi.nlm.nih.gov/42964675
+
+### 7. Mid-Infrared Modulation Accelerates Associative Learning via Improved Cortical Network Communication.
+
+- first/last authors: Yong He ... Jianxiong Zhang
+- venue/date: Neuroscience bulletin / 2026-12-09
+- doi: 10.1007/s12264-026-01760-w
+- pmid: 43159031
+- url: https://pubmed.ncbi.nlm.nih.gov/43159031
+
+### 8. Inside-out intelligence: Nested brain computation and the next generation of AI.
+
+- authors: György Buzsáki
+- venue/date: Neuron / 2026-12-09
+- doi: 10.1016/j.neuron.2026.11.008
+- pmid: 43160183
+- url: https://pubmed.ncbi.nlm.nih.gov/43160183
+
+### 9. Neural correlates of deliberative decision-making in the monkey zona incerta.
+
+- first/last authors: Kathryn Branam ... Long Ding
+- venue/date: The Journal of neuroscience : the official journal of the Society for Neuroscience / 2026-12-08
+- doi: 10.1523/jneurosci.1365-26.2026
+- pmid: 43154840
+- url: https://pubmed.ncbi.nlm.nih.gov/43154840
+
+### 10. Integration of unexpected emotional cues in face-body compounds during implicit processing: a predictive coding perspective
+
+- first/last authors: Liu, J. ... Ding, X.
 - venue/date: bioRxiv / 2026-12-07
-- doi: 10.64898/2026.03.18.712662
-- url: https://doi.org/10.64898/2026.03.18.712662
+- doi: 10.64898/2026.12.02.770526
+- url: https://doi.org/10.64898/2026.12.02.770526
 
-### 5. Cognitive world: bridging human cognition and hybrid digital reality in the neuromorphic era.
+### 11. Shared circuit modules drive feeding avoidance
 
-- first/last authors: Saeed Banaeian Far ... Mohammad Reza Chalak Qazani
-- venue/date: Biological cybernetics / 2026-12-07
-- doi: 10.1007/s00422-026-01069-x
-- pmid: 43149736
-- url: https://pubmed.ncbi.nlm.nih.gov/43149736
-
-### 6. Circular inference in visual cortical hierarchies in schizophrenia.
-
-- first/last authors: Shuhei Hara ... Hidehiko Takahashi
-- venue/date: Psychiatry and clinical neurosciences / 2026-07-14
-- doi: 10.1111/pcn.70104
-- pmid: 42449492
-- url: https://pubmed.ncbi.nlm.nih.gov/42449492
+- first/last authors: Pontes, G. ... Sterne, G. R.
+- venue/date: bioRxiv / 2026-12-07
+- doi: 10.64898/2026.12.05.771458
+- url: https://doi.org/10.64898/2026.12.05.771458
