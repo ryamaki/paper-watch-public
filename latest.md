@@ -1,4 +1,4 @@
-# Paper candidates for 2026-12-16
+# Paper candidates for 2026-12-17
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
@@ -9,26 +9,25 @@ Public metadata index for ChatGPT Task. Abstracts and scoring details are intent
 
 ## Candidates
 
-### 1. Resolving Conflict over Time: A Temporal and Oscillatory Perspective on Intertemporal Reward Decision-Making.
+### 1. Precuneus Inter-Brain Synchrony Tracks Dyadic Interaction Dynamics During Naturalistic Competitive Gaming: A Dual-Scanner fMRI Hyperscanning Study.
 
-- first/last authors: Jia-Jia Jin ... Xin-Lu Cai
-- venue/date: NeuroImage / 2026-12-15
-- doi: 10.1016/j.neuroimage.2026.122399
-- pmid: 43192618
-- url: https://pubmed.ncbi.nlm.nih.gov/43192618
+- first/last authors: Zhiwei Ye ... Yuzheng Hu
+- venue/date: Social cognitive and affective neuroscience / 2026-12-15
+- doi: 10.1093/scan/nsag097
+- pmid: 43194502
+- url: https://pubmed.ncbi.nlm.nih.gov/43194502
 
-### 2. MAG-GCN: A multi-scale graph convolutional network for predicting adolescent mental health from multimodal data.
+### 2. Gated sparse attention U-Net transformer with reinforcement learning for 3D intracerebral hemorrhage segmentation in brain CT.
 
-- first/last authors: Yun Bai ... Bowen Cai
-- venue/date: PloS one / 2026-12-15
-- doi: 10.1371/journal.pone.0344905
-- pmid: 43191780
-- url: https://pubmed.ncbi.nlm.nih.gov/43191780
+- first/last authors: Sana Ullah ... Tae-Seong Kim
+- venue/date: Medical & biological engineering & computing / 2026-12-16
+- doi: 10.1007/s11517-026-03734-6
+- pmid: 43193808
+- url: https://pubmed.ncbi.nlm.nih.gov/43193808
 
-### 3. Prenatal PFAS exposure and child internalizing symptoms: Modifying role of placental iodine, an exploratory analysis.
+### 3. Development of a genetically encoded fluorescent indicator for monitoring GPR52 activation
 
-- first/last authors: Aderonke A Akinkugbe ... Rosalind J Wright
-- venue/date: International journal of hygiene and environmental health / 2026-12-15
-- doi: 10.1016/j.ijheh.2026.114964
-- pmid: 43192151
-- url: https://pubmed.ncbi.nlm.nih.gov/43192151
+- first/last authors: Bastian Hengerer ... Yulong Li
+- venue/date: eLife / 2026-12-16
+- doi: 10.7554/elife.111113
+- url: https://elifesciences.org/articles/111113
