@@ -1,76 +1,69 @@
-# Paper candidates for 2026-12-19
+# Paper candidates for 2026-12-20
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 9
-- records available privately: 9
+- records listed: 8
+- records available privately: 8
 
 ## Candidates
 
-### 1. Neural representations of beliefs in a multi-dimensional inference task
+### 1. Minimal mean-field gated parietal circuit model for flexible perceptual decisions
 
-- first/last authors: Zhang, P. Q. ... Fairhall, A. L.
-- venue/date: bioRxiv / 2026-12-16
-- doi: 10.64898/2025.12.31.697231
-- url: https://doi.org/10.64898/2025.12.31.697231
+- first/last authors: Lenfesty, B. ... Wong-Lin, K.
+- venue/date: bioRxiv / 2026-12-17
+- doi: 10.1101/2025.09.09.675139
+- url: https://doi.org/10.1101/2025.09.09.675139
 
-### 2. A neuromodulated mixture-of-experts model learns reusable strategies for flexible decision making
+### 2. The effects of overtraining on cue salience are mediated by the medial prefrontal cortex in male rats.
 
-- first/last authors: Mohanta, S. ... Tye, K. M.
-- venue/date: bioRxiv / 2026-12-16
-- doi: 10.64898/2026.12.14.773937
-- url: https://doi.org/10.64898/2026.12.14.773937
+- first/last authors: Tegan S Knott ... Verity J Brown
+- venue/date: Behavioural brain research / 2026-12-18
+- doi: 10.1016/j.bbr.2026.116629
+- pmid: 43211691
+- url: https://pubmed.ncbi.nlm.nih.gov/43211691
 
-### 3. A pre-existing CS- population implements new learning during extinction to preserve learned value
+### 3. Hippocampal conditioning code dominates and disrupts the place code
 
-- first/last authors: Yap, E.-L. ... Axel, R.
-- venue/date: bioRxiv / 2026-12-16
-- doi: 10.64898/2026.12.14.772898
-- url: https://doi.org/10.64898/2026.12.14.772898
+- first/last authors: Wirtshafter, H. S. ... Disterhoft, J. F.
+- venue/date: bioRxiv / 2026-12-17
+- doi: 10.64898/2026.02.17.706430
+- url: https://doi.org/10.64898/2026.02.17.706430
 
-### 4. Red-shifted chemigenetic glutamate indicators for recording multiplexed neural computation
+### 4. Preserved sustained attention and salience network recruitment during tonic mechanical pain
 
-- authors: Nikki Tjahjono, Ji-You Min, Julie A. Chouinard, Philipe R.F. Mendonça, Yihan Jin, Helen Farrants, Daigo Okada, Corinna S. Oswell, Hidehiko Inagaki, Eric R. Schreiter, Gregory Corder, Luke D. Lavis, Alessio Andreoni, Ehud Y. Isacoff, Lin Tian
-- venue/date: Cell / 2026-12-18
-- doi: 10.1016/j.cell.2026.11.033
-- url: https://www.cell.com/cell/fulltext/S0092-8674(26)01448-0
+- first/last authors: Kelleher, E. ... Seymour, B.
+- venue/date: bioRxiv / 2026-12-17
+- doi: 10.64898/2026.12.15.774332
+- url: https://doi.org/10.64898/2026.12.15.774332
 
-### 5. Human prefrontal cortex integrates distinct features of perceptual experience.
+### 5. TopoEEGNet: a compact motor-imagery decoder with an exact band-by-channel decomposition of its decisions.
 
-- first/last authors: Marco K Wittmann ... Stephen M Fleming
-- venue/date: The Journal of neuroscience : the official journal of the Society for Neuroscience / 2026-12-17
-- doi: 10.1523/jneurosci.2181-25.2026
-- pmid: 43206130
-- url: https://pubmed.ncbi.nlm.nih.gov/43206130
+- authors: Hardik Chadda
+- venue/date: Journal of neural engineering / 2026-12-18
+- doi: 10.1088/1741-2552/aed0e1
+- pmid: 43211202
+- url: https://pubmed.ncbi.nlm.nih.gov/43211202
 
-### 6. The primate amygdala as a neuroecological decision system
+### 6. Population coding of sound at single-cell resolution in the living cochlea
 
-- authors: Fabian Grabenhorst
-- venue/date: Neuron / 2026-12-18
-- doi: 10.1016/j.neuron.2026.10.026
-- url: https://www.cell.com/neuron/fulltext/S0896-6273(26)00822-6
+- first/last authors: Presker, M. A. ... Kim, J.
+- venue/date: bioRxiv / 2026-12-17
+- doi: 10.64898/2026.12.09.772631
+- url: https://doi.org/10.64898/2026.12.09.772631
 
-### 7. muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling.
+### 7. Persistent spines mark dynamic neighborhoods during continual motor learning
 
-- first/last authors: Muhammad Noman Almani ... Shreya Saxena
-- venue/date: Nature methods / 2026-12-17
-- doi: 10.1038/s41592-026-03395-1
-- pmid: 43206567
-- url: https://pubmed.ncbi.nlm.nih.gov/43206567
+- first/last authors: Adhikari, P. ... Wu, Y.-W.
+- venue/date: bioRxiv / 2026-12-17
+- doi: 10.64898/2026.12.13.748830
+- url: https://doi.org/10.64898/2026.12.13.748830
 
-### 8. Brain-targeting metrics invert across a time-bounded CNS exposure window: a simulation study of intranasal nose-to-brain delivery under sparse evidence.
+### 8. Investigating bias-aware expert consensus in a resource-constrained zebrafish brain segmentation.
 
-- first/last authors: Tae-Yoon Kim ... Jung-Hyun Kim
-- venue/date: European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences / 2026-12-17
-- doi: 10.1016/j.ejps.2026.107750
-- pmid: 43205853
-- url: https://pubmed.ncbi.nlm.nih.gov/43205853
-
-### 9. Evaluating the Influence of Attention on Neural State Boundaries during Narratives
-
-- first/last authors: Oetringer, D. ... Geerligs, L.
-- venue/date: bioRxiv / 2026-12-16
-- doi: 10.64898/2026.12.14.773852
-- url: https://doi.org/10.64898/2026.12.14.773852
+- first/last authors: Ashutosh Jena ... Pilani Nkomozepi
+- venue/date: Computer methods and programs in biomedicine / 2026-12-17
+- doi: 10.1016/j.cmpb.2026.109751
+- pmid: 43211365
+- url: https://pubmed.ncbi.nlm.nih.gov/43211365
