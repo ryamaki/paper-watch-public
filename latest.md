@@ -1,69 +1,64 @@
-# Paper candidates for 2026-12-20
+# Paper candidates for 2026-12-21
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 8
-- records available privately: 8
+- records listed: 7
+- records available privately: 7
 
 ## Candidates
 
-### 1. Minimal mean-field gated parietal circuit model for flexible perceptual decisions
+### 1. Thalamic neurotensin signaling in the central amygdala promotes punishment resistance
 
-- first/last authors: Lenfesty, B. ... Wong-Lin, K.
-- venue/date: bioRxiv / 2026-12-17
-- doi: 10.1101/2025.09.09.675139
-- url: https://doi.org/10.1101/2025.09.09.675139
+- first/last authors: Olivera-Pasilio, V. ... Li, H.
+- venue/date: bioRxiv / 2026-12-18
+- doi: 10.64898/2026.12.17.774337
+- url: https://doi.org/10.64898/2026.12.17.774337
 
-### 2. The effects of overtraining on cue salience are mediated by the medial prefrontal cortex in male rats.
+### 2. Expecting to Teach and Motor Learning: An Integrative Review of the First Decade of Research.
 
-- first/last authors: Tegan S Knott ... Verity J Brown
-- venue/date: Behavioural brain research / 2026-12-18
-- doi: 10.1016/j.bbr.2026.116629
-- pmid: 43211691
-- url: https://pubmed.ncbi.nlm.nih.gov/43211691
+- first/last authors: Marco Túlio Silva Batista ... Guilherme Menezes Lage
+- venue/date: Journal of motor behavior / 2026-12-19
+- doi: 10.1080/00222895.2026.2781234
+- pmid: 43216126
+- url: https://pubmed.ncbi.nlm.nih.gov/43216126
 
-### 3. Hippocampal conditioning code dominates and disrupts the place code
+### 3. Disruption of shared neural representations of self and others' aversive experiences in the ventromedial prefrontal cortex of Shank3-deficient mice.
 
-- first/last authors: Wirtshafter, H. S. ... Disterhoft, J. F.
-- venue/date: bioRxiv / 2026-12-17
-- doi: 10.64898/2026.02.17.706430
-- url: https://doi.org/10.64898/2026.02.17.706430
+- first/last authors: Ziyan Huang ... Teruhiro Okuyama
+- venue/date: Nature communications / 2026-12-18
+- doi: 10.1038/s41467-026-79795-w
+- pmid: 43212305
+- url: https://pubmed.ncbi.nlm.nih.gov/43212305
 
-### 4. Preserved sustained attention and salience network recruitment during tonic mechanical pain
+### 4. Behavioral and neural responses to unexpected changes in inspiratory load.
 
-- first/last authors: Kelleher, E. ... Seymour, B.
-- venue/date: bioRxiv / 2026-12-17
-- doi: 10.64898/2026.12.15.774332
-- url: https://doi.org/10.64898/2026.12.15.774332
+- first/last authors: Maria Geisler ... Ilona Croy
+- venue/date: NeuroImage / 2026-12-18
+- doi: 10.1016/j.neuroimage.2026.122405
+- pmid: 43211704
+- url: https://pubmed.ncbi.nlm.nih.gov/43211704
 
-### 5. TopoEEGNet: a compact motor-imagery decoder with an exact band-by-channel decomposition of its decisions.
+### 5. Age and emotional valence shape the recapitulation of encoding neural signatures at retrieval.
 
-- authors: Hardik Chadda
-- venue/date: Journal of neural engineering / 2026-12-18
-- doi: 10.1088/1741-2552/aed0e1
-- pmid: 43211202
-- url: https://pubmed.ncbi.nlm.nih.gov/43211202
+- first/last authors: Leonard Faul ... Elizabeth A Kensinger
+- venue/date: Imaging neuroscience (Cambridge, Mass.) / 2026-12-17
+- doi: 10.1162/imag.a.1493
+- pmid: 43214529
+- url: https://pubmed.ncbi.nlm.nih.gov/43214529
 
-### 6. Population coding of sound at single-cell resolution in the living cochlea
+### 6. Associations between striatal neurochemical changes and resting-state functional connectivity following transcranial temporal interference stimulation.
 
-- first/last authors: Presker, M. A. ... Kim, J.
-- venue/date: bioRxiv / 2026-12-17
-- doi: 10.64898/2026.12.09.772631
-- url: https://doi.org/10.64898/2026.12.09.772631
+- first/last authors: Shota Kimura ... Hisato Sugata
+- venue/date: Brain stimulation / 2026-12-19
+- doi: 10.1016/j.brs.2026.103286
+- pmid: 43216653
+- url: https://pubmed.ncbi.nlm.nih.gov/43216653
 
-### 7. Persistent spines mark dynamic neighborhoods during continual motor learning
+### 7. Sarcoplasmic Reticulum Calcium Loading Encodes Short-Term Memory in Cardiac Pacemaker Cells
 
-- first/last authors: Adhikari, P. ... Wu, Y.-W.
-- venue/date: bioRxiv / 2026-12-17
-- doi: 10.64898/2026.12.13.748830
-- url: https://doi.org/10.64898/2026.12.13.748830
-
-### 8. Investigating bias-aware expert consensus in a resource-constrained zebrafish brain segmentation.
-
-- first/last authors: Ashutosh Jena ... Pilani Nkomozepi
-- venue/date: Computer methods and programs in biomedicine / 2026-12-17
-- doi: 10.1016/j.cmpb.2026.109751
-- pmid: 43211365
-- url: https://pubmed.ncbi.nlm.nih.gov/43211365
+- first/last authors: He, I. K. ... Maltsev, V. A.
+- venue/date: bioRxiv / 2026-12-18
+- doi: 10.64898/2026.12.17.774833
+- url: https://doi.org/10.64898/2026.12.17.774833
