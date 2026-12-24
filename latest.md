@@ -1,4 +1,4 @@
-# Paper candidates for 2026-12-24
+# Paper candidates for 2026-12-25
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
@@ -9,32 +9,33 @@ Public metadata index for ChatGPT Task. Abstracts and scoring details are intent
 
 ## Candidates
 
-### 1. Prediction of violence victimisation among children and adolescents using machine learning.
+### 1. Basolateral Amygdala Projections to the Prelimbic Cortex Gate the Motivational Value of Reward Cues.
 
-- first/last authors: Jennifer L Mendoza-Alonzo ... Keming Yuan
-- venue/date: Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention / 2026-12-22
-- doi: 10.1136/ip-2025-045938
-- pmid: 42988606
-- url: https://pubmed.ncbi.nlm.nih.gov/42988606
+- first/last authors: Mandy Rita LeCocq ... Anne-Noël Samaha
+- venue/date: eNeuro / 2026-12-22
+- doi: 10.1523/eneuro.0267-26.2026
+- pmid: 43228589
+- url: https://pubmed.ncbi.nlm.nih.gov/43228589
 
-### 2. FMRFamide signaling modulates olfactory memory through dopaminergic neurons in Drosophila.
+### 2. Attention gates reward modulation of short-term ocular dominance plasticity.
 
-- first/last authors: Zihao Gao ... Ayako Tonoki
-- venue/date: Neuroscience research / 2026-12-22
-- doi: 10.1016/j.neures.2026.105178
-- pmid: 43228325
-- url: https://pubmed.ncbi.nlm.nih.gov/43228325
+- first/last authors: Fangxing Song ... Min Bao
+- venue/date: NeuroImage / 2026-12-23
+- doi: 10.1016/j.neuroimage.2026.122415
+- pmid: 43234079
+- url: https://pubmed.ncbi.nlm.nih.gov/43234079
 
-### 3. Rapid neocortical network changes via dendritic plateau-induced plasticity
+### 3. A supramammillary-septal circuit for REM sleep-dependent consolidation of social memory
 
-- first/last authors: Kuo Xiao ... Jeffrey C. Magee
-- venue/date: Nature / 2026-12-23
-- doi: 10.1038/s41586-026-11435-1
-- url: https://www.nature.com/articles/s41586-026-11435-1
+- first/last authors: Qin, H. ... Chen, X.
+- venue/date: bioRxiv / 2026-12-22
+- doi: 10.64898/2026.01.13.699230
+- url: https://doi.org/10.64898/2026.01.13.699230
 
-### 4. Disentangling cue, action, and reward co-variables within neural dynamics of hypocretin/orexin neurons in behaving mice
+### 4. Sleep Architecture, Overnight Brain Physiology, and Neurobehavioral Vulnerability in Medical Trainees.
 
-- first/last authors: Eva Bracey ... Denis Burdakov
-- venue/date: Communications Biology / 2026-12-23
-- doi: 10.1038/s42003-026-11515-y
-- url: https://www.nature.com/articles/s42003-026-11515-y
+- first/last authors: Youquan Ning ... Fajin Lv
+- venue/date: Journal of sleep research / 2026-12-24
+- doi: 10.1111/jsr.70562
+- pmid: 43237171
+- url: https://pubmed.ncbi.nlm.nih.gov/43237171
