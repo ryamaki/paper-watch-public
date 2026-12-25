@@ -1,41 +1,34 @@
-# Paper candidates for 2026-12-25
+# Paper candidates for 2026-12-26
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 4
-- records available privately: 4
+- records listed: 3
+- records available privately: 3
 
 ## Candidates
 
-### 1. Basolateral Amygdala Projections to the Prelimbic Cortex Gate the Motivational Value of Reward Cues.
+### 1. On-chip training and planning with cognitive maps on a memristive chip.
 
-- first/last authors: Mandy Rita LeCocq ... Anne-Noël Samaha
-- venue/date: eNeuro / 2026-12-22
-- doi: 10.1523/eneuro.0267-26.2026
-- pmid: 43228589
-- url: https://pubmed.ncbi.nlm.nih.gov/43228589
+- first/last authors: Tong Wang ... J Joshua Yang
+- venue/date: Nature / 2026-12-23
+- doi: 10.1038/s41586-026-11456-w
+- pmid: 43234963
+- url: https://pubmed.ncbi.nlm.nih.gov/43234963
 
-### 2. Attention gates reward modulation of short-term ocular dominance plasticity.
+### 2. Dendritic plateau potentials drive rapid plasticity and learning in the neocortex.
 
-- first/last authors: Fangxing Song ... Min Bao
-- venue/date: NeuroImage / 2026-12-23
-- doi: 10.1016/j.neuroimage.2026.122415
-- pmid: 43234079
-- url: https://pubmed.ncbi.nlm.nih.gov/43234079
+- first/last authors: Courtney E Yaeger ... Mark T Harnett
+- venue/date: Nature / 2026-12-23
+- doi: 10.1038/s41586-026-11327-4
+- pmid: 43234965
+- url: https://pubmed.ncbi.nlm.nih.gov/43234965
 
-### 3. A supramammillary-septal circuit for REM sleep-dependent consolidation of social memory
+### 3. Targeted pharmacological intervention reveals bile acid-associated intestinal immune-metabolic dysregulation underlying triclosan-induced neurotoxicity in zebrafish.
 
-- first/last authors: Qin, H. ... Chen, X.
-- venue/date: bioRxiv / 2026-12-22
-- doi: 10.64898/2026.01.13.699230
-- url: https://doi.org/10.64898/2026.01.13.699230
-
-### 4. Sleep Architecture, Overnight Brain Physiology, and Neurobehavioral Vulnerability in Medical Trainees.
-
-- first/last authors: Youquan Ning ... Fajin Lv
-- venue/date: Journal of sleep research / 2026-12-24
-- doi: 10.1111/jsr.70562
-- pmid: 43237171
-- url: https://pubmed.ncbi.nlm.nih.gov/43237171
+- first/last authors: Zhuling Xu ... Qiuhui Qian
+- venue/date: Fish & shellfish immunology / 2026-12-24
+- doi: 10.1016/j.fsi.2026.111889
+- pmid: 43240504
+- url: https://pubmed.ncbi.nlm.nih.gov/43240504
