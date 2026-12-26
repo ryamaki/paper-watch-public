@@ -1,34 +1,46 @@
-# Paper candidates for 2026-12-26
+# Paper candidates for 2026-12-27
 
 Public metadata index for ChatGPT Task. Abstracts and scoring details are intentionally omitted.
 
 ## Summary
 
-- records listed: 3
-- records available privately: 3
+- records listed: 5
+- records available privately: 5
 
 ## Candidates
 
-### 1. On-chip training and planning with cognitive maps on a memristive chip.
+### 1. N-(2-(1H-Indol-2-yl)ethyl)-2-(1H-indol-3-yl)-N-methylethan-1-amine (CPI-7168): 5-HT2A Partial Agonist and 5-HT2C Agonist Displaying an Atypical Antipsychotic Signature In Vivo.
 
-- first/last authors: Tong Wang ... J Joshua Yang
-- venue/date: Nature / 2026-12-23
-- doi: 10.1038/s41586-026-11456-w
-- pmid: 43234963
-- url: https://pubmed.ncbi.nlm.nih.gov/43234963
+- first/last authors: Thane Jones ... Sean Ekins
+- venue/date: ACS chemical neuroscience / 2026-12-26
+- doi: 10.1021/acschemneuro.6c00666
+- pmid: 43242707
+- url: https://pubmed.ncbi.nlm.nih.gov/43242707
 
-### 2. Dendritic plateau potentials drive rapid plasticity and learning in the neocortex.
+### 2. The Ingestive Response Reflects Neural Dynamics in Gustatory Cortex
 
-- first/last authors: Courtney E Yaeger ... Mark T Harnett
-- venue/date: Nature / 2026-12-23
-- doi: 10.1038/s41586-026-11327-4
-- pmid: 43234965
-- url: https://pubmed.ncbi.nlm.nih.gov/43234965
+- first/last authors: Baas-Thomas, N. ... Mahmood, A.
+- venue/date: bioRxiv / 2026-12-25
+- doi: 10.1101/2025.10.01.679845
+- url: https://doi.org/10.1101/2025.10.01.679845
 
-### 3. Targeted pharmacological intervention reveals bile acid-associated intestinal immune-metabolic dysregulation underlying triclosan-induced neurotoxicity in zebrafish.
+### 3. Improved global accuracy in RNA structure prediction with Nucleo
 
-- first/last authors: Zhuling Xu ... Qiuhui Qian
-- venue/date: Fish & shellfish immunology / 2026-12-24
-- doi: 10.1016/j.fsi.2026.111889
-- pmid: 43240504
-- url: https://pubmed.ncbi.nlm.nih.gov/43240504
+- first/last authors: Joshi, C. K. ... Das, R.
+- venue/date: bioRxiv / 2026-12-25
+- doi: 10.64898/2026.12.07.771142
+- url: https://doi.org/10.64898/2026.12.07.771142
+
+### 4. Parallel Wires: A Conserved Principle of Contralateral-Ipsilateral Segregation in the Visual Corpus Callosum
+
+- first/last authors: Wang, J. ... Wang, X.
+- venue/date: bioRxiv / 2026-12-25
+- doi: 10.1101/2025.09.30.679451
+- url: https://doi.org/10.1101/2025.09.30.679451
+
+### 5. Dopaminergic Modulation of Mushroom Body Output Neurons Mediates Nociception-Induced Escape in Drosophila
+
+- first/last authors: Yang, C.-L. ... Chiang, A.-S.
+- venue/date: bioRxiv / 2026-12-25
+- doi: 10.64898/2026.01.04.697536
+- url: https://doi.org/10.64898/2026.01.04.697536
